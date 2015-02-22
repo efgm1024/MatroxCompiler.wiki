@@ -12,13 +12,20 @@
 
 ## Programa inicial
     # Programa 1: Bienvenido a Matrox #
+
+    # La función main empieza la ejecución de una aplicación en Matrox #
     function integer main[]
         print "Hola Mundo Loco"
         giveback 0
     end
     # Fin función main #
+
 ## Comentarios
+Un texto comentado tiene la forma `# Some text #`. Los programadores insertan comentarios para documentar los programas y mejorar su legibilidad. Los comentarios son ignorados por el compilador.
+
 ## Tipos
+Los tipos primitivos que Matrox puede administrar son `integer`, `boolean`, `character`, `number` y `string`.
+
 ## Instrucciones de control
 ### Condicional
 ### While
