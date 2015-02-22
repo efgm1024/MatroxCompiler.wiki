@@ -39,10 +39,21 @@ Los tipos primitivos que Matrox puede administrar son `integer`, `boolean`, `cha
       string test_string <- "Hola Mundo"
   end
 ```
-Los 
+* Los identificadores pueden inicial con `_`. `$`, o una letra, luego pueden contener letras, números o `_`.
+* Los caracteres van encerrados dentro de `\ \`.
+* Los booleanos pueden ser tener uno de los dos valores permitidos. `true` o `false`.
+* Las cadenas estan delimitadas por `" "`. 
 
 ## Instrucciones de control
 ### Condicional
+```
+  # Programa 3: Condicionales #
+  
+  # La función main empieza la ejecución de una aplicación en Matrox #
+  function integer main[]
+      
+  end
+```
 ### While
 ### For
 ### Switch
