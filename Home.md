@@ -11,6 +11,12 @@
 5. [Funciones](#funciones)
 
 ## Programa inicial
+    # Programa 1: Bienvenido a Matrox #
+    function integer main[]
+        print "Hola Mundo Loco"
+        giveback 0
+    end
+    # Fin función main #
 ## Comentarios
 ## Tipos
 ## Instrucciones de control
