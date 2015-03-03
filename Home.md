@@ -26,6 +26,11 @@
 Un texto comentado tiene la forma `# Some text #`. Los programadores insertan comentarios para documentar los programas y mejorar su legibilidad. Los comentarios son ignorados por el compilador.
 
 ## Tipos
+```
+# Sintaxis básica #
+
+type identifier <- value
+```
 Los tipos primitivos que Matrox puede administrar son `integer`, `boolean`, `character`, `number` y `string`.
 ```
   # Programa 2: Tipos en Matrox #
@@ -50,6 +55,20 @@ Los tipos primitivos que Matrox puede administrar son `integer`, `boolean`, `cha
 # Sintaxis básica #
 
 if (expr)
+  statements
+end
+
+if (expr)
+  statements
+else
+  statements
+end
+
+if (expr)
+  statements
+else if (expr)
+  ...
+else
   statements
 end
 ```
