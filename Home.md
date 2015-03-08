@@ -17,7 +17,7 @@
   # La función main empieza la ejecución de una aplicación en Matrox #
   function integer main[]
       print "Hola Mundo Loco"
-      giveback 0
+      give_back 0
   end
   # Fin función main #
 ```
@@ -30,6 +30,10 @@ Un texto comentado tiene la forma `# Some text #`. Los programadores insertan co
 # Sintaxis básica #
 
 type identifier <- value
+
+type identifier
+...
+identifier <- value
 ```
 Los tipos primitivos que Matrox puede administrar son `integer`, `boolean`, `character`, `number` y `string`.
 ```
@@ -154,7 +158,7 @@ Una instrucción de repetición permite al programador especificar que un progra
     print "El promedio de las diez notas es "
     print promedio
 
-    giveback 0
+    give_back 0
   end
 ```
 ### For
@@ -254,3 +258,48 @@ Un camino más óptimo para la selección multiple utilizando la instrucción `i
 
 ```
 ## Funciones
+
+```
+  # Sintaxis Básica #
+
+  # Declaración #
+  function return_type identifier[type param1, type param2, ..., type paramN]
+    statements
+    give_back return_type
+  end
+
+  # Llamado #
+  identifier[param1, param2, ..., paramN]
+```
+Las funciones en Matrox son porciones de código que se encargan de encapsular procedimintos repetitivos de código para ser utilizados posteriormente para complementar otras tareas más complejas. Veamos el siguiente ejemplo:
+
+```
+  # Programa 7: Declaración y llamado de funciones #
+  # Encontrar el mayor de tres números #
+
+  # La función main empieza la ejecución de una aplicación en Matrox #
+  function integer main[]
+    number num1, num2, num3
+    print "Escriba tres números para identificar el mayor de ellos"
+    get_value num1
+    get_value num2
+    get_value num3
+    print "El mayor de ellos es: "
+    print max[num1, num2, num3]
+    give_back 0
+  end
+
+  function number max[number num1, number num2, number num3]
+    number valorMaximo <- num1
+
+    if (num2 > valorMaximo)
+      valorMaximo <- num2
+    end
+
+    if (num3 > valorMaximo)
+      valorMaximo <- num3
+    end
+
+    give_back valorMaximo
+  end
+```
