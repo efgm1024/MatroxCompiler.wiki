@@ -47,73 +47,73 @@ Los tipos primitivos que Matrox puede administrar son `integer`, `boolean`, `cha
 * Los identificadores pueden inicial con `_`. `$`, o una letra, luego pueden contener letras, números o `_`.
 * Los caracteres van encerrados dentro de `\ \`.
 * Los booleanos pueden ser tener uno de los dos valores permitidos. `true` o `false`.
-* Las cadenas estan delimitadas por `" "`. 
+* Las cadenas estan delimitadas por `" "`.
 
 ## Instrucciones de control
 ### Condicional
 ```
-# Sintaxis básica #
+  # Sintaxis básica #
 
-if (expr)
-  statements
-end
+  if (boolean_expr)
+    statements
+  end
 
-if (expr)
-  statements
-else
-  statements
-end
+  if (boolean_expr)
+    statements
+  else
+    statements
+  end
 
-if (expr)
-  statements
-else if (expr)
-  ...
-else
-  statements
-end
+  if (boolean_expr)
+    statements
+  else if (boolean_expr)
+    ...
+  else
+    statements
+  end
 ```
 
 Una condición es una expresión que puede ser verdadera (`true`) o falsa (`false`). La instrucción if en Matrox permite al programa tomar una decisión, con base en el valor de una condición. Observe el siguiente ejemplo:
 ```
   # Programa 3: Condicionales #
-  
+
   # La función main empieza la ejecución de una aplicación en Matrox #
   function integer main[]
       # Declarando dos enteros para compararlos #
       integer num1
       integer num2
-      
-      # getvalue obtiene la entrada de la consola y print escribe en la consola #
+
+      # get_value obtiene la entrada de la consola y print escribe en la consola #
       print "Ingrese el primer entero: "
-      getvalue num1
+      get_value num1
       print "Ingrese el segundo entero: "
-      getvalue num2
-      
+      get_value num2
+
       # num1 es igual que num2 #
       if (num1 = num2)
         print "Los números son iguales"
       end
-      
+
       # num1 es diferente que num2 #
       if (num1 <> num2)
         print "Los números son diferentes"
       end
-      
+
       # num1 es menor que num2 #
       if (num1 < num2)
         print "Num1 es menor que Num2"
       end
-      
+
       # num1 es mayor que num2 #
       if (num1 > num2)
         print "Num1 es mayor que Num2"
       end
-      
+
       # num1 es menor o igual que num2 #
       if (num1 <= num2)
         print "Num1 es menor o igual que Num2"
       end
-      
+
       # num1 es mayor o igual que num2 #
       if (num1 >= num2)
         print "Num1 es mayor o igual que Num2"
@@ -121,6 +121,136 @@ Una condición es una expresión que puede ser verdadera (`true`) o falsa (`fals
   end
 ```
 ### While
+```
+  # Sintaxis básica #
+
+  while (boolean_expr)
+    statements
+  end
+
+```
+Una instrucción de repetición permite al programador especificar que un programa debe repetir una acción mientras cierta condición sea verdadera.
+
+```
+  # Programa 4: Ciclo While #
+  # Promedio de diez calificaciones #
+
+  # La función main empieza la ejecución de una aplicación en Matrox #
+  function integer main[]
+    number total <- 0
+    integer contadorCalif <- 1
+    number calificacion
+    number promedio
+
+    while (contadorCalif <= 10)
+      print "Escriba la calificación: "
+      get_value calificacion
+      total <- total + calificacion
+      contadorCalif <- contadorCalif + 1
+    end
+
+    promedio <- total / 10
+
+    print "El promedio de las diez notas es "
+    print promedio
+
+    giveback 0
+  end
+```
 ### For
+```
+  # Sintaxis básica #
+
+  for (cont, boolean_expr, inc)
+    statements
+  end
+```
+La instrucción `for` condensa en el encabezado la estructura común de un ciclo. Observe el siguiente ejemplo
+
+```
+  # Programa 5: Ciclo For #
+  # Impresión de números de 1 a 10 #
+
+  # La función main empieza la ejecución de una aplicación en Matrox #
+  function integer main[]
+    for (integer i <- 1; i <= 10, i <- i + 1)
+      print "Contador: "
+      print i
+    end
+  end
+```
 ### Switch
+```
+  # Sintaxis básica #
+
+  switch(integer)
+    option 1
+      statements
+    end
+
+    option 2, 3, 4
+      statements
+    end
+    ...
+    option by_default
+      statements
+    end
+  end
+
+  switch(character)
+    option \a\
+      statements
+    end
+
+    option \b\, \c\, \d\
+      statements
+    end
+    ...
+    option by_default
+      statements
+    end
+  end
+```
+Un camino más óptimo para la selección multiple utilizando la instrucción `if`...`else if`...`else` es la instrucción `switch` de selección múltiple para variables de tipo entero y caracter. Observe el siguiente ejemplo:
+```
+  # Programa 6: Selección múltiple con Switch #
+  # Clasificador de notas #
+
+  # La función main empieza la ejecución de una aplicación en Matrox #
+  function integer main[]
+    integer nota
+
+    while (true)
+      print "Ingrese una nota entre 0 y 10"
+      get_value nota
+
+      if (nota >= 0 and nota <= 10)
+        stop
+      end
+    end
+
+    switch (nota)
+      option 9, 10
+        print "Obtienes una A"
+      end
+
+      option 8
+        print "Obtienes una B"
+      end
+
+      option 7
+        print "Obtienes una C"
+      end
+
+      option 6
+        print "Obtienes una D"
+      end
+
+      option by_default
+        print "Obtienes una F"
+      end
+    end
+  end
+
+```
 ## Funciones
