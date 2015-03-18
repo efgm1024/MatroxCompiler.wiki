@@ -1,4 +1,7 @@
 ![Logo](http://res.cloudinary.com/dodpsiyv0/image/upload/c_scale,w_250/v1424639316/matrox-hd_tnwkun.png)
+#Matrox es...
+Un lenguaje de programación de código abierto enfocado en la rápida comprensión y poca documentación. Su elegante sintaxis se siente natural al leerla y fácil al escribirla.
+
 ## Temas
 1. [Programa inicial](#programa-inicial)
 2. [Comentarios](#comentarios)
@@ -169,7 +172,7 @@ Una instrucción de repetición permite al programador especificar que un progra
     statements
   end
 ```
-La instrucción `for` condensa en el encabezado la estructura común de un ciclo. Observe el siguiente ejemplo
+La instrucción `for` condensa en el encabezado la estructura común de un ciclo controlado por contador. Primero se necesita la inicialización de un contador que se modifica en en ciclo. Segundo la condición booleana para que el ciclo for se detenga. Tercero la operación que desea realizar con el contador declarado en el encabezado del for. Observe el siguiente ejemplo
 
 ```
   # Programa 5: Ciclo For #
@@ -215,7 +218,7 @@ La instrucción `for` condensa en el encabezado la estructura común de un ciclo
     end
   end
 ```
-Un camino más óptimo para la selección multiple utilizando la instrucción `if`...`else if`...`else` es la instrucción `switch` de selección múltiple para variables de tipo entero y caracter. Observe el siguiente ejemplo:
+Un camino más óptimo para la selección múltiple utilizando la instrucción `if`...`else if`...`else` es la instrucción `switch` de selección múltiple para variables de tipo entero y carácter. Observe el siguiente ejemplo:
 ```
   # Programa 6: Selección múltiple con Switch #
   # Clasificador de notas #
