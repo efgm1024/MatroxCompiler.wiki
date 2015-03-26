@@ -34,11 +34,13 @@ Un texto comentado tiene la forma `# Some text #`. Los programadores insertan co
 
 type identifier <- value;
 
+type identifier <- value, identifier <- value, ... , identifier <- value;
+
 type identifier;
 ...
 identifier <- value;
 ```
-Los tipos primitivos que Matrox puede administrar son `integer`, `boolean`, `character`, `number` y `string`.
+Los tipos primitivos que Matrox puede administrar son `integer`, `boolean`, `character`, `number` y `string`. Para declarar una variable de un tipo se declara tal como la sintáxis básica lo explica, con la salvedad de cuando se utiliza una lista de declaraciones el programador está obligado a inicializar las variables con un valor.
 ```
   # Programa 2: Tipos en Matrox #
 
