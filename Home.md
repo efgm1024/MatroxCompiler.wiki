@@ -76,7 +76,7 @@ Los tipos primitivos que Matrox puede administrar son `integer`, `boolean`, `cha
   elseif (boolean_expr)
     ...
   else
-    statements
+    statements;
   end
 ```
 
@@ -272,7 +272,7 @@ Un camino más óptimo para la selección múltiple utilizando la instrucción `
   end
 
   # Llamado #
-  identifier[param1, param2, ..., paramN]
+  identifier[param1, param2, ..., paramN];
 ```
 Las funciones en Matrox son porciones de código que se encargan de encapsular procedimintos repetitivos de código para ser utilizados posteriormente al complementar otras tareas más complejas. El propósito de la instrucción `give_back` es que el método retorna un valor al método que le ha llamado. Si no se necesita el valor de retorno el return_type de la función puede ser `void` y no es necesaria la instrucción `give_back`. Veamos el siguiente ejemplo:
 
