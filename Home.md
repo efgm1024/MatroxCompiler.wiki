@@ -19,8 +19,8 @@ Un lenguaje de programación de código abierto enfocado en la rápida comprensi
 
   # La función main empieza la ejecución de una aplicación en Matrox #
   function integer main[]
-      print "Hola Mundo Loco"
-      give_back 0
+      print "Hola Mundo Loco";
+      give_back 0;
   end
   # Fin función main #
 ```
@@ -32,11 +32,11 @@ Un texto comentado tiene la forma `# Some text #`. Los programadores insertan co
 ```
 # Sintaxis básica #
 
-type identifier <- value
+type identifier <- value;
 
-type identifier
+type identifier;
 ...
-identifier <- value
+identifier <- value;
 ```
 Los tipos primitivos que Matrox puede administrar son `integer`, `boolean`, `character`, `number` y `string`.
 ```
@@ -44,11 +44,11 @@ Los tipos primitivos que Matrox puede administrar son `integer`, `boolean`, `cha
 
   # La función main empieza la ejecución de una aplicación en Matrox #
   function integer main[]
-      integer test_int <- 10
-      character test_char <- \c\
-      boolean test_bool <- true
-      number test_number <- 10.10
-      string test_string <- "Hola Mundo"
+      integer test_int <- 10;
+      character test_char <- \c\;
+      boolean test_bool <- true;
+      number test_number <- 10.10;
+      string test_string <- "Hola Mundo";
   end
 ```
 * Los identificadores pueden inicial con `_`. `$`, o una letra, luego pueden contener letras, números o `_`.
@@ -62,18 +62,18 @@ Los tipos primitivos que Matrox puede administrar son `integer`, `boolean`, `cha
   # Sintaxis básica #
 
   if (boolean_expr)
-    statements
+    statements;
   end
 
   if (boolean_expr)
-    statements
+    statements;
   else
-    statements
+    statements;
   end
 
   if (boolean_expr)
-    statements
-  else if (boolean_expr)
+    statements;
+  elseif (boolean_expr)
     ...
   else
     statements
@@ -87,43 +87,43 @@ Una condición es una expresión que puede ser verdadera (`true`) o falsa (`fals
   # La función main empieza la ejecución de una aplicación en Matrox #
   function integer main[]
       # Declarando dos enteros para compararlos #
-      integer num1
-      integer num2
+      integer num1;
+      integer num2;
 
       # get_value obtiene la entrada de la consola y print escribe en la consola #
-      print "Ingrese el primer entero: "
-      get_value num1
-      print "Ingrese el segundo entero: "
-      get_value num2
+      print "Ingrese el primer entero: ";
+      get_value num1;
+      print "Ingrese el segundo entero: ";
+      get_value num2;
 
       # num1 es igual que num2 #
       if (num1 = num2)
-        print "Los números son iguales"
+        print "Los números son iguales";
       end
 
       # num1 es diferente que num2 #
       if (num1 <> num2)
-        print "Los números son diferentes"
+        print "Los números son diferentes";
       end
 
       # num1 es menor que num2 #
       if (num1 < num2)
-        print "Num1 es menor que Num2"
+        print "Num1 es menor que Num2";
       end
 
       # num1 es mayor que num2 #
       if (num1 > num2)
-        print "Num1 es mayor que Num2"
+        print "Num1 es mayor que Num2";
       end
 
       # num1 es menor o igual que num2 #
       if (num1 <= num2)
-        print "Num1 es menor o igual que Num2"
+        print "Num1 es menor o igual que Num2";
       end
 
       # num1 es mayor o igual que num2 #
       if (num1 >= num2)
-        print "Num1 es mayor o igual que Num2"
+        print "Num1 es mayor o igual que Num2";
       end
   end
 ```
@@ -132,7 +132,7 @@ Una condición es una expresión que puede ser verdadera (`true`) o falsa (`fals
   # Sintaxis básica #
 
   while (boolean_expr)
-    statements
+    statements;
   end
 
 ```
@@ -144,32 +144,32 @@ Una instrucción de repetición permite al programador especificar que un progra
 
   # La función main empieza la ejecución de una aplicación en Matrox #
   function integer main[]
-    number total <- 0
-    integer contadorCalif <- 1
-    number calificacion
-    number promedio
+    number total <- 0;
+    integer contadorCalif <- 1;
+    number calificacion;
+    number promedio;
 
     while (contadorCalif <= 10)
-      print "Escriba la calificación: "
-      get_value calificacion
-      total <- total + calificacion
-      contadorCalif <- contadorCalif + 1
+      print "Escriba la calificación: ";
+      get_value calificacion;
+      total <- total + calificacion;
+      contadorCalif <- contadorCalif + 1;
     end
 
-    promedio <- total / 10
+    promedio <- total / 10;
 
-    print "El promedio de las diez notas es "
-    print promedio
+    print "El promedio de las diez notas es ";
+    print promedio;
 
-    give_back 0
+    give_back 0;
   end
 ```
 ### For
 ```
   # Sintaxis básica #
 
-  for (cont, boolean_expr, inc)
-    statements
+  for (cont; boolean_expr; inc)
+    statements;
   end
 ```
 La instrucción `for` condensa en el encabezado la estructura común de un ciclo controlado por contador. Primero se necesita la inicialización de un contador de tipo `integer` que sera la variable de control. Segundo la condición booleana que se verifica en cada iteracion si cumple, se ejecuta el bloque dentro de la estructura. Tercero la operación de incremento o decremento que se desea realizar con el contador declarado en el encabezado del for. Observe el siguiente ejemplo
@@ -180,9 +180,9 @@ La instrucción `for` condensa en el encabezado la estructura común de un ciclo
 
   # La función main empieza la ejecución de una aplicación en Matrox #
   function integer main[]
-    for (integer i <- 1; i <= 10, i <- i + 1)
-      print "Contador: "
-      print i
+    for (integer i <- 1; i <= 10; i <- i + 1)
+      print "Contador: ";
+      print i;
     end
   end
 ```
@@ -192,69 +192,69 @@ La instrucción `for` condensa en el encabezado la estructura común de un ciclo
 
   switch(integer)
     option 1
-      statements
+      statements;
     end
 
     option 2, 3, 4
-      statements
+      statements;
     end
     ...
     option by_default
-      statements
+      statements;
     end
   end
 
   switch(character)
     option \a\
-      statements
+      statements;
     end
 
     option \b\, \c\, \d\
-      statements
+      statements;
     end
     ...
     option by_default
-      statements
+      statements;
     end
   end
 ```
-Un camino más óptimo para la selección múltiple utilizando la instrucción `if`...`else if`...`else` es la instrucción `switch` de selección múltiple para variables de tipo entero y carácter. Cada `option` puede ejecutar múltiples lineas de código. Todos deben de terminar con un `end`, que indica que debe seguirse la ejecución del programa. El caso `by_default` se ejecuta si no hubo coincidencia entre las option y la variable que recibe el switch. Observe el siguiente ejemplo:
+Un camino más óptimo para la selección múltiple utilizando la instrucción `if`...`else if`...`else` es la instrucción `switch` de selección múltiple para variables de tipo entero y carácter. Cada `option` puede ejecutar múltiples lineas de código. Todos deben de terminar con un `end`, que indica que debe continuar la ejecución del programa. El caso `by_default` se ejecuta si no hubo coincidencia entre las option y la variable que recibe el switch. Cada option puede tener más de una posibilidad, así para todas las posibilidades se ejecuta la misma poción de código. Observe el siguiente ejemplo:
 ```
   # Programa 6: Selección múltiple con Switch #
   # Clasificador de notas #
 
   # La función main empieza la ejecución de una aplicación en Matrox #
   function integer main[]
-    integer nota
-
-    while (true)
-      print "Ingrese una nota entre 0 y 10"
-      get_value nota
+    integer nota;
+    boolean correcto <- false;
+    while (not correcto)
+      print "Ingrese una nota entre 0 y 10";
+      get_value nota;
 
       if (nota >= 0 and nota <= 10)
-        stop
+        correcto <- tue;
       end
     end
 
     switch (nota)
       option 9, 10
-        print "Obtienes una A"
+        print "Obtienes una A";
       end
 
       option 8
-        print "Obtienes una B"
+        print "Obtienes una B";
       end
 
       option 7
-        print "Obtienes una C"
+        print "Obtienes una C";
       end
 
       option 6
-        print "Obtienes una D"
+        print "Obtienes una D";
       end
 
       option by_default
-        print "Obtienes una F"
+        print "Obtienes una F";
       end
     end
   end
@@ -267,14 +267,14 @@ Un camino más óptimo para la selección múltiple utilizando la instrucción `
 
   # Declaración #
   function return_type identifier[type param1, type param2, ..., type paramN]
-    statements
-    give_back return_type
+    statements;
+    give_back return_type;
   end
 
   # Llamado #
   identifier[param1, param2, ..., paramN]
 ```
-Las funciones en Matrox son porciones de código que se encargan de encapsular procedimintos repetitivos de código para ser utilizados posteriormente para complementar otras tareas más complejas. Veamos el siguiente ejemplo:
+Las funciones en Matrox son porciones de código que se encargan de encapsular procedimintos repetitivos de código para ser utilizados posteriormente al complementar otras tareas más complejas. El propósito de la instrucción `give_back` es que el método retorna un valor al método que le ha llamado. Si no se necesita el valor de retorno el return_type de la función puede ser `void` y no es necesaria la instrucción `give_back`. Veamos el siguiente ejemplo:
 
 ```
   # Programa 7: Declaración y llamado de funciones #
@@ -282,27 +282,27 @@ Las funciones en Matrox son porciones de código que se encargan de encapsular p
 
   # La función main empieza la ejecución de una aplicación en Matrox #
   function integer main[]
-    number num1, num2, num3
-    print "Escriba tres números para identificar el mayor de ellos"
-    get_value num1
-    get_value num2
-    get_value num3
-    print "El mayor de ellos es: "
-    print max[num1, num2, num3]
-    give_back 0
+    number num1, num2, num3;
+    print "Escriba tres números para identificar el mayor de ellos";
+    get_value num1;
+    get_value num2;
+    get_value num3;
+    print "El mayor de ellos es: ";
+    print max[num1, num2, num3];
+    give_back 0;
   end
 
   function number max[number num1, number num2, number num3]
-    number valorMaximo <- num1
+    number valorMaximo <- num1;
 
     if (num2 > valorMaximo)
-      valorMaximo <- num2
+      valorMaximo <- num2;
     end
 
     if (num3 > valorMaximo)
-      valorMaximo <- num3
+      valorMaximo <- num3;
     end
 
-    give_back valorMaximo
+    give_back valorMaximo;
   end
 ```
