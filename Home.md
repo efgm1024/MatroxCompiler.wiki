@@ -172,7 +172,7 @@ Una instrucción de repetición permite al programador especificar que un progra
     statements
   end
 ```
-La instrucción `for` condensa en el encabezado la estructura común de un ciclo controlado por contador. Primero se necesita la inicialización de un contador que se modifica en en ciclo. Segundo la condición booleana para que el ciclo for se detenga. Tercero la operación que desea realizar con el contador declarado en el encabezado del for. Observe el siguiente ejemplo
+La instrucción `for` condensa en el encabezado la estructura común de un ciclo controlado por contador. Primero se necesita la inicialización de un contador de tipo `integer` que sera la variable de control. Segundo la condición booleana que se verifica en cada iteracion si cumple, se ejecuta el bloque dentro de la estructura. Tercero la operación de incremento o decremento que se desea realizar con el contador declarado en el encabezado del for. Observe el siguiente ejemplo
 
 ```
   # Programa 5: Ciclo For #
