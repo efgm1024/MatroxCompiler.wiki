@@ -218,7 +218,7 @@ La instrucción `for` condensa en el encabezado la estructura común de un ciclo
     end
   end
 ```
-Un camino más óptimo para la selección múltiple utilizando la instrucción `if`...`else if`...`else` es la instrucción `switch` de selección múltiple para variables de tipo entero y carácter. Observe el siguiente ejemplo:
+Un camino más óptimo para la selección múltiple utilizando la instrucción `if`...`else if`...`else` es la instrucción `switch` de selección múltiple para variables de tipo entero y carácter. Cada `option` puede ejecutar múltiples lineas de código. Todos deben de terminar con un `end`, que indica que debe seguirse la ejecución del programa. El caso `by_default` se ejecuta si no hubo coincidencia entre las options y la variable que recibe el switch a evaluar. Observe el siguiente ejemplo:
 ```
   # Programa 6: Selección múltiple con Switch #
   # Clasificador de notas #
