@@ -282,7 +282,7 @@ Las funciones en Matrox son porciones de código que se encargan de encapsular p
 
   # La función main empieza la ejecución de una aplicación en Matrox #
   function integer main[]
-    number num1, num2, num3;
+    number num1 <- 0, num2 <- 0, num3 <- 0;
     print "Escriba tres números para identificar el mayor de ellos";
     get_value num1;
     get_value num2;
